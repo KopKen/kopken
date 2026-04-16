@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Data Pesanan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Admin Panel</h1>
+  <p>Data Pesanan Masuk</p>
+</header>
+
+<div class="container">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Menu</th>
+        <th>Harga</th>
+        <th>Jumlah</th>
+        <th>Subtotal</th>
+      </tr>
+    </thead>
+    <tbody id="dataAdmin"></tbody>
+  </table>
+
+  <div class="total" id="totalAdmin">Total: Rp0</div>
+
+  <button onclick="hapusSemua()">Hapus Semua Pesanan</button>
+  <button onclick="logoutAdmin()">Logout</button>
+  <button onclick="kembali()">Kembali ke Halaman Utama</button>
+
+</div>
+
+<script>
+  if (localStorage.getItem("isAdmin") !== "true") {
+    alert("Silakan login sebagai admin!");
+    window.location.href = "login.html";
+  }
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pemesanan Kopi Kenangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Kopi Kenangan</h1>
+  <p>Website Pemesanan Online</p>
+</header>
+
+<div class="container">
+  <label>Nama Pembeli</label>
+  <input type="text" id="nama">
+
+  <label>Pilih Menu</label>
+  <select id="menu">
+    <option value="18000">Kopi Kenangan Mantan</option>
+    <option value="20000">Kopi Kenangan Mantan Milk</option>
+    <option value="22000">Americano</option>
+    <option value="23000">Cappuccino</option>
+  </select>
+
+  <label>Jumlah</label>
+  <input type="number" id="jumlah" value="1" min="1">
+
+  <button onclick="tambahPesanan()">Tambah Pesanan</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Menu</th>
+        <th>Harga</th>
+        <th>Jumlah</th>
+        <th>Subtotal</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody id="daftarPesanan"></tbody>
+  </table>
+
+  <div class="total" id="totalBayar">Total: Rp0</div>
+</div>
+
+<button onclick="checkout()">Checkout</button>
+<button onclick="window.location.href='login.html'">
+  Masuk ke Admin
+</button>
+
+
+<button onclick="resetPesanan()">Reset</button>
+
+
+<script src="script.js"></script>
+</body>
+</html>
